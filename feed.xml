@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>My Textcast Feed</title>
+    <link>https://pearsonnt-netizen.github.io/my-textcast-feed</link>
+    <description>Private podcast episodes created with Textcast.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 02:08:12 GMT</lastBuildDate>
+    <generator>Textcast</generator>
+    <atom:link href="https://pearsonnt-netizen.github.io/my-textcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>Textcast</itunes:author>
+    <itunes:summary>Private podcast episodes created with Textcast.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <item>
+      <title>ketamine</title>
+      <guid isPermaLink="false">097fce52-9b5e-44ab-a421-bab43410f085</guid>
+      <pubDate>Fri, 11 Dec 2026 02:08:08 GMT</pubDate>
+      <enclosure url="https://github.com/pearsonnt-netizen/my-textcast-feed/releases/download/episodes-2026-12/ketamine-097fce52.m4a" length="2721659" type="audio/x-m4a"/>
+      <itunes:duration>05:40</itunes:duration>
+      <itunes:summary>ALEX: Welcome back. Today we’re tackling one of the biggest paradigm shifts in modern psychiatry: ketamine. For decades, the standard story for antidepressants was all about monoamines—serotonin, norepinephrine, dopamine—and waiting four to six weeks to see if anything budged. Th</itunes:summary>
+      <description>ALEX: Welcome back. Today we’re tackling one of the biggest paradigm shifts in modern psychiatry: ketamine. For decades, the standard story for antidepressants was all about monoamines—serotonin, norepinephrine, dopamine—and waiting four to six weeks to see if anything budged. Then ketamine shows up, an old-school dissociative anesthetic, and lifts severe, treatment-resistant depression in a matter of hours.
+
+JORDAN: And the wildest part? Even though we use it clinically every day now, the exact mechanism is still a bit of a pharmacological detective story.
+
+ALEX: Right, because on paper it almost sounds like a paradox. Ketamine is an NMDA receptor antagonist. It blocks glutamate, the brain’s main excitatory neurotransmitter. So how does blocking excitation end up rapidly rebuilding neural</description>
+      <content:encoded>&lt;p&gt;ALEX: Welcome back. Today we’re tackling one of the biggest paradigm shifts in modern psychiatry: ketamine. For decades, the standard story for antidepressants was all about monoamines—serotonin, norepinephrine, dopamine—and waiting four to six weeks to see if anything budged. Then ketamine shows up, an old-school dissociative anesthetic, and lifts severe, treatment-resistant depression in a matter of hours.&lt;/p&gt;&lt;p&gt;JORDAN: And the wildest part? Even though we use it clinically every day now, the exact mechanism is still a bit of a pharmacological detective story.&lt;/p&gt;&lt;p&gt;ALEX: Right, because on paper it almost sounds like a paradox. Ketamine is an NMDA receptor antagonist. It blocks glutamate, the brain’s main excitatory neurotransmitter. So how does blocking excitation end up rapidly rebuilding neural&lt;/p&gt;</content:encoded>
+    </item>
+  </channel>
+</rss>
